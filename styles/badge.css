@@ -1,0 +1,19 @@
+/* styles/badge.css */
+.badge{
+  position:absolute; top:12px; right:12px;
+  display:inline-flex; align-items:center; gap:6px;
+  padding: 8px 12px;
+  color:#fff; font-weight:800; font-size: 13px;
+  border-radius: 10px;
+  background-image: linear-gradient(90deg, #dc2626, #b91c1c); /* red-600 -> red-700 */
+  box-shadow: 0 10px 18px rgba(220,38,38,.28);
+}
+.badge .icon{ display:inline-block; }
+
+.badge-pulse{
+  animation: badgePulse 1.4s ease-in-out infinite;
+}
+@keyframes badgePulse{
+  0%,100%{ transform: translateZ(0); box-shadow: 0 10px 18px rgba(220,38,38,.28); }
+  50%{ transform: translateZ(0) scale(1.03); box-shadow: 0 16px 26px rgba(220,38,38,.36); }
+}

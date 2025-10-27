@@ -1,0 +1,62 @@
+/* styles/header-basic.css */
+:root{
+  --ink:#0f172a;
+  --muted:#94a3b8;
+  --bg:#000;            /* header bg */
+  --blue:#2563eb;
+  --blue-700:#1d4ed8;
+}
+
+.hdr{
+  position: sticky; top:0; z-index:50;
+  background: var(--bg);
+  box-shadow: 0 1px 0 rgba(255,255,255,.06);
+}
+.hdr-ctr{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.hdr-row{
+  height: 64px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+
+/* Logo */
+.hdr-logo{
+  display:flex; align-items:center; gap:8px;
+  text-decoration:none;
+}
+.hdr-logo-icon{
+  width: 40px; height:40px; border-radius: 10px;
+  display:flex; align-items:center; justify-content:center;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+.hdr-logo-text{
+  font-size: 20px; font-weight: 800;
+  color: #f8fafc;
+}
+
+/* Desktop nav (≥768px) */
+.hdr-nav{
+  display:none; align-items:center; gap:24px;
+}
+@media (min-width:768px){ .hdr-nav{ display:flex; } }
+
+.hdr-link{
+  display:flex; align-items:center; gap:8px;
+  color:#e5e7eb; font-weight:600; text-decoration:none;
+  transition: color .15s ease;
+}
+.hdr-link:hover{ color:#93c5fd; }
+
+/* Mobile icon nav (<768px) */
+.hdr-mobi{
+  display:flex; gap:16px; align-items:center;
+}
+@media (min-width:768px){ .hdr-mobi{ display:none; } }
+.hdr-ico{
+  color:#e5e7eb; transition: color .15s ease;
+}
+.hdr-ico:hover{ color:#93c5fd; }
+
